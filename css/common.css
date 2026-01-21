@@ -1,0 +1,54 @@
+/* 공통 스타일 */
+html{font-size: 16px;}
+body{
+    color: #555;
+}
+.title>h2{
+    color: #000;
+    font-size: 40px;
+}
+.title>p{
+    padding-top: 10px;
+    color: #555;
+}
+
+
+/*----------------------------- header -----------------------------*/
+header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+header>div{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 250px;
+    transition: 0.5s;
+}
+header>div:hover{
+    background-color: hsla(0, 0%, 100%,70%);
+}
+header>div>h1{
+    font-size: 35px;
+    letter-spacing: 3.5px;
+}
+header>div>h1>a{
+    color: black;
+} 
+header>div>nav{
+
+}
+header>div>nav>a{
+    color: black;
+    padding: 0 20px;
+    display: inline-block; 
+    vertical-align: middle;
+    font-size: 20px;
+}
+.ic{
+    font-family: 'Material Symbols Outlined';
+    font-size: 50px;
+}
